@@ -165,7 +165,7 @@ GameObject:
   - component: {fileID: 1087019318}
   - component: {fileID: 1087019317}
   - component: {fileID: 1087019316}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Square
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -441,17 +441,37 @@ PrefabInstance:
       propertyPath: Speed
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 1978253891413433843, guid: fb53dc58f57c00147a2bb298c6ce5958, type: 3}
+      propertyPath: speed
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1978253891413433843, guid: fb53dc58f57c00147a2bb298c6ce5958, type: 3}
+      propertyPath: radius
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1978253891413433843, guid: fb53dc58f57c00147a2bb298c6ce5958, type: 3}
+      propertyPath: distance
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1978253891413433843, guid: fb53dc58f57c00147a2bb298c6ce5958, type: 3}
+      propertyPath: forceJump
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 1978253891413433843, guid: fb53dc58f57c00147a2bb298c6ce5958, type: 3}
+      propertyPath: isGrounded
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2527998474988044898, guid: fb53dc58f57c00147a2bb298c6ce5958, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 3269244622007255316, guid: fb53dc58f57c00147a2bb298c6ce5958, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.03
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3269244622007255316, guid: fb53dc58f57c00147a2bb298c6ce5958, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3269244622007255316, guid: fb53dc58f57c00147a2bb298c6ce5958, type: 3}
       propertyPath: m_LocalPosition.z

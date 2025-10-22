@@ -1,48 +1,95 @@
-// ...existing code...
-using UnityEngine; // Importa el namespace principal de Unity (GameObject, MonoBehaviour, etc.)
-using UnityEngine.InputSystem; // Importa el nuevo Input System de Unity para leer acciones de entrada
 
-public class PlayerController : MonoBehaviour // Clase que controla el comportamiento del jugador; hereda de MonoBehaviour
+using Unity.VisualScripting;     
+using UnityEngine;
+using UnityEngine.InputSystem;
+public class PlayerController : MonoBehaviour
 {
-    Rigidbody2D playerRb; // Campo privado para almacenar la referencia al componente Rigidbody2D
-    PlayerInput playerInput; // Campo privado para almacenar la referencia al componente PlayerInput
+    Rigidbody2D playerRigidbody;
+    PlayerInput playerInput;
+    Animator controlAnimator;
+    [Range(0f, 5f)]
+    public float speed;
+    public float forceJump;
 
-    [Range(0, 5)] // Atributo que crea un control deslizante en el Inspector para limitar el rango de Speed entre 0 y 5
-    public float Speed = 5f; // Velocidad pública del jugador, editable desde el Inspector
+    [Header("Ground check settings")]
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public bool isGrounded;
+    public float radius;
+    public float distance;
+
+
+
     void Start()
     {
-        playerRb = GetComponent<Rigidbody2D>(); // Obtiene y guarda el componente Rigidbody2D del mismo GameObject
-        playerInput = GetComponent<PlayerInput>(); // Obtiene y guarda el componente PlayerInput del mismo GameObject
+        playerRigidbody = GetComponent<Rigidbody2D>();
+        playerInput = GetComponent<PlayerInput>();
+        controlAnimator = GetComponent<Animator>();
+    }
+
+    void Update()
+    {
+        isGrounded = Physics2D.CircleCast(transform.position, radius, Vector2.down, distance, LayerMask.GetMask("Ground"));
+        if (playerInput.actions["Jump"].WasCompletedThisFrame() && isGrounded)
+        {
+            Jump();
+        }
     }
 
 
-    // FixedUpdate is called at a fixed interval and is used for physics updates
     void FixedUpdate()
     {
+        PlayerMovement();
     }
+
 
 
 
     void PlayerMovement()
     {
-        Vector2 movementInput = playerInput.actions["Move"].ReadValue<Vector2>(); // Lee el valor de la acción "Move" del Input System como un Vector2
-        playerRb.linearVelocity = new Vector2(movementInput.x * Speed, playerRb.linearVelocity.y); // Actualiza la velocidad lineal del Rigidbody2D en el eje X según la entrada y la velocidad
-        if (MoveInput.y > 0)
+        Vector2 movementInput = playerInput.actions["Move"].ReadValue<Vector2>();
+        playerRigidbody.linearVelocity = new Vector2(movementInput.x * speed, playerRigidbody.linearVelocity.y);
+
+        if (movementInput.x > 0)
         {
-            
+            transform.localScale = new Vector3(1, 1, 1);
+        }
+        else if (movementInput.x < 0)
+        {
+            transform.localScale = new Vector3(-1, 1, 1);
         }
 
 
+        if (movementInput.x != 0 && isGrounded)
+        {
+            controlAnimator.SetBool("isWalking", true);
+        }
+        else
+        {
+            controlAnimator.SetBool("isWalking", false);
+        }
+
     }
+        void Jump()
+        {
+            playerRigidbody.AddForce(Vector2.up * forceJump, ForceMode2D.Impulse);
+        }
+
+
+        void OnDrawGizmos()
+        {
+            Gizmos.color = Color.red;
+            Gizmos.DrawSphere(transform.position + Vector3.down * distance, radius);
+
+        }
+        
+        
+
+
+    
+
+    }
+    
 
 
 
 
-
-
-
-
-
-}

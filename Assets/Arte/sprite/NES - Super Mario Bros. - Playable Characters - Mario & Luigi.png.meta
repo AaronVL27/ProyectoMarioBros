@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: db1775cf0be7a084a9909b138a587f49
+guid: 8ef6c26e903f3d745bde5c8369eb28de
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5770477964040028471
-    second: Arcade - Galaga - Miscellaneous - General Sprites_0
+      213: -5308853766121785771
+    second: NES - Super Mario Bros. - Playable Characters - Mario & Luigi_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -74,7 +74,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: 3
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -139,13 +139,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Arcade - Galaga - Miscellaneous - General Sprites_0
+      name: NES - Super Mario Bros. - Playable Characters - Mario & Luigi_0
       rect:
         serializedVersion: 2
-        x: 1
-        y: 199
-        width: 16
-        height: 16
+        x: 156
+        y: 216
+        width: 129
+        height: 188
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -154,18 +154,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9cebc217dd42befa0800000000000000
-      internalID: -5770477964040028471
+      spriteID: 556f0d190a92356b0800000000000000
+      internalID: -5308853766121785771
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Arcade - Galaga - Miscellaneous - General Sprites_1
+      name: MARIO - IDLE- 0
       rect:
         serializedVersion: 2
-        x: 19
-        y: 199
+        x: 0
+        y: 412
         width: 16
         height: 16
       alignment: 0
@@ -176,18 +176,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 17048080b61489f45b49f4154db04054
-      internalID: 826303675
+      spriteID: 0f5890ddd0d8bc44989e3a56615f7bb9
+      internalID: -485941562
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Arcade - Galaga - Miscellaneous - General Sprites_2
+      name: Mario_Walk_0
       rect:
         serializedVersion: 2
-        x: 37
-        y: 199
+        x: 20
+        y: 412
         width: 16
         height: 16
       alignment: 0
@@ -198,18 +198,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 22b06869c286cbd48b5a328283959ea1
-      internalID: -599024170
+      spriteID: d7da364790c0d3a41818200b6359de29
+      internalID: -302062997
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Arcade - Galaga - Miscellaneous - General Sprites_3
+      name: Mario_Walk_1
       rect:
         serializedVersion: 2
-        x: 55
-        y: 199
+        x: 38
+        y: 412
         width: 16
         height: 16
       alignment: 0
@@ -220,18 +220,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ff42fb68f479f2d44a97a585553d35dc
-      internalID: 317785053
+      spriteID: cfd56d488cdade64bb4373257aed52a6
+      internalID: -504426652
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Arcade - Galaga - Miscellaneous - General Sprites_4
+      name: Mario_Walk_3
       rect:
         serializedVersion: 2
-        x: 73
-        y: 199
+        x: 56
+        y: 412
         width: 16
         height: 16
       alignment: 0
@@ -242,18 +242,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cbe5759711e73694c8733f12206004b5
-      internalID: -577038605
+      spriteID: 21e8884f6b7944949bf09598ca9161a9
+      internalID: 634392125
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Arcade - Galaga - Miscellaneous - General Sprites_5
+      name: Mario_Stop_0
       rect:
         serializedVersion: 2
-        x: 91
-        y: 199
+        x: 76
+        y: 412
         width: 16
         height: 16
       alignment: 0
@@ -264,30 +264,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a76f50f511da13747b53bf5d2f3d5d4a
-      internalID: -1725254974
+      spriteID: 41b111c41473ce34fadcf4260fba21ca
+      internalID: 1137917222
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Arcade - Galaga - Miscellaneous - General Sprites_6
+      name: NES - Super Mario Bros. - Playable Characters - Mario & Luigi_1
       rect:
         serializedVersion: 2
-        x: 109
-        y: 199
+        x: 96
+        y: 412
         width: 16
         height: 16
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f40183927bbcd1a429b34a4d3dac1dba
-      internalID: 867126125
+      spriteID: 983f4a890e28bd1408feb6a1d8519e67
+      internalID: -1275280816
       vertices: []
       indices: 
       edges: []
@@ -296,7 +296,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 3c7ec170e3225854c9264c1a53796f69
+    spriteID: a96a3d5105872bf4d92752d8a0ce5eaa
     internalID: 0
     vertices: []
     indices: 
@@ -306,13 +306,13 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Arcade - Galaga - Miscellaneous - General Sprites_0: -5770477964040028471
-      Arcade - Galaga - Miscellaneous - General Sprites_1: 826303675
-      Arcade - Galaga - Miscellaneous - General Sprites_2: -599024170
-      Arcade - Galaga - Miscellaneous - General Sprites_3: 317785053
-      Arcade - Galaga - Miscellaneous - General Sprites_4: -577038605
-      Arcade - Galaga - Miscellaneous - General Sprites_5: -1725254974
-      Arcade - Galaga - Miscellaneous - General Sprites_6: 867126125
+      3: -485941562
+      Mario_Stop_0: 1137917222
+      Mario_Walk_0: -302062997
+      Mario_Walk_1: -504426652
+      Mario_Walk_3: 634392125
+      NES - Super Mario Bros. - Playable Characters - Mario & Luigi_0: -5308853766121785771
+      NES - Super Mario Bros. - Playable Characters - Mario & Luigi_1: -1275280816
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

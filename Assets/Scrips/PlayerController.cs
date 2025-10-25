@@ -32,6 +32,7 @@ public class PlayerController : MonoBehaviour
         if (playerInput.actions["Jump"].WasCompletedThisFrame() && isGrounded)
         {
             Jump();
+
         }
     }
 
@@ -72,21 +73,12 @@ public class PlayerController : MonoBehaviour
     void Jump()
     {
         playerRigidbody.AddForce(Vector2.up * forceJump, ForceMode2D.Impulse);
-
-        if (isGrounded == false)
-        {
-            controlAnimator.SetBool("isJump", false);
-        }
-        else if (!isGrounded)
-        {
-            controlAnimator.SetBool("isJump", true);
-        }
-
+      
     }
 
         void OnDrawGizmos()
         {
-        Gizmos.color = Color.red;
+            Gizmos.color = Color.red;
             Gizmos.DrawSphere(transform.position + Vector3.down * distance, radius);
 
         }
@@ -98,7 +90,4 @@ public class PlayerController : MonoBehaviour
 
     }
     
-
-
-
 

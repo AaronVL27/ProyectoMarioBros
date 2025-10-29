@@ -68,6 +68,14 @@ public class PlayerController : MonoBehaviour
         {
             controlAnimator.SetBool("isWalking", false);
         }
+        if (!isGrounded)
+        {
+            controlAnimator.SetBool("isJump", true);
+        }
+        else
+        {
+            controlAnimator.SetBool("isJump", false);
+        }
 
     }
     void Jump()

@@ -131,7 +131,7 @@ GameObject:
   - component: {fileID: 51890182}
   m_Layer: 0
   m_Name: DeadZone
-  m_TagString: Untagged
+  m_TagString: Dead
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -224,6 +224,18 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1984323266149598571, guid: 25328af1d0f472b488476cc9e39cc852, type: 3}
   m_PrefabInstance: {fileID: 7922082687809139375}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &201991053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 201991038}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0064991d4b31234ca5aa4a16d43142e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &536245401
 GameObject:
   m_ObjectHideFlags: 0
@@ -9577,6 +9589,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerTransform: {fileID: 201991052}
+  offset: {x: 0, y: 0, z: 0}
 --- !u!1 &1466568630
 GameObject:
   m_ObjectHideFlags: 0
@@ -16546,7 +16559,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1984323266149598571, guid: 25328af1d0f472b488476cc9e39cc852, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: 0.01
       objectReference: {fileID: 0}
     - target: {fileID: 1984323266149598571, guid: 25328af1d0f472b488476cc9e39cc852, type: 3}
       propertyPath: m_LocalRotation.w
@@ -16632,6 +16645,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3807582887414487134, guid: 25328af1d0f472b488476cc9e39cc852, type: 3}
       insertIndex: -1
       addedObject: {fileID: 201991046}
+    - targetCorrespondingSourceObject: {fileID: 3807582887414487134, guid: 25328af1d0f472b488476cc9e39cc852, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 201991053}
   m_SourcePrefab: {fileID: 100100000, guid: 25328af1d0f472b488476cc9e39cc852, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

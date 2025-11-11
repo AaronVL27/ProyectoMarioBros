@@ -1183,7 +1183,7 @@ TextureImporter:
         width: 16
         height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1192,6 +1192,72 @@ TextureImporter:
       bones: []
       spriteID: 1185c983751228143a956049e626883d
       internalID: -32193469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Super Mario Bros. - Miscellaneous - Tileset_44
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 552
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 191c67d84d7be63498cf16b36a405cf7
+      internalID: 1746600938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Super Mario Bros. - Miscellaneous - Tileset_45
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 535
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c401d63a02921a9409a5b6b7092b63df
+      internalID: -1933659076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Super Mario Bros. - Miscellaneous - Tileset_46
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 535
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02cf6adb8707ca94fa2fbca396760a0c
+      internalID: -1604312958
       vertices: []
       indices: 
       edges: []
@@ -1249,6 +1315,9 @@ TextureImporter:
       NES - Super Mario Bros. - Miscellaneous - Tileset_41: -2082492835
       NES - Super Mario Bros. - Miscellaneous - Tileset_42: -1770115836
       NES - Super Mario Bros. - Miscellaneous - Tileset_43: -32193469
+      NES - Super Mario Bros. - Miscellaneous - Tileset_44: 1746600938
+      NES - Super Mario Bros. - Miscellaneous - Tileset_45: -1933659076
+      NES - Super Mario Bros. - Miscellaneous - Tileset_46: -1604312958
       NES - Super Mario Bros. - Miscellaneous - Tileset_5: 4334354384481051406
       NES - Super Mario Bros. - Miscellaneous - Tileset_6: -440372254975491782
       NES - Super Mario Bros. - Miscellaneous - Tileset_7: 861788986416180228

@@ -22,8 +22,7 @@ public class CameraController : MonoBehaviour
     void FollowxPosition()
     {
         Vector3 newPosition = transform.position;
-        newPosition.z = playerTransform.position.z;
-        newPosition.y = playerTransform.position.y;
+        newPosition.x = playerTransform.position.x;
         transform.position = newPosition + offset;
     }
 

@@ -1,4 +1,6 @@
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class EnemyBehaviour : MonoBehaviour
 {
@@ -7,10 +9,22 @@ public class EnemyBehaviour : MonoBehaviour
     public EnemyState actualState;
     public float speed = 2f;
 
+    [Header("Player check settings")]
+
+    public bool checkPlayer;
+    public float radius;
+    public float distance;
+
 
 
     void Update()
     {
+
+
+        checkPlayer = Physics2D.CircleCast(transform.position, radius, Vector2.down, distance, LayerMask.GetMask("Player"));
+
+
+
         switch (actualState)
         {
             case EnemyState.Patrolling:
@@ -23,14 +37,14 @@ public class EnemyBehaviour : MonoBehaviour
     }
 
 void Patrol()
-    {
+   {
         bool toRight = true;
 
 
 
         if (toRight)
         {
-            transform.Translate(Vector2.right * Time.deltaTime * epeed);
+            transform.Translate(Vector2.right * Time.deltaTime * speed);
         }
         else
         {
@@ -42,6 +56,15 @@ void Patrol()
     {
         
     }
+
+    void OnDrawGizmos()
+    {
+        Gizmos.color = Color.blue;
+        Gizmos.DrawWireSphere(transform.position + Vector3.down * distance, radius);
+
+    }
+
+
 
 
 }

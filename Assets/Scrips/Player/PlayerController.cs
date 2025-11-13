@@ -43,13 +43,6 @@ public class PlayerController : MonoBehaviour
     }
 
 
-    void FixedUpdate()
-    {
-        PlayerMovement();
-    }
-
-
-
 
     void PlayerMovement()
     {
@@ -94,9 +87,6 @@ public class PlayerController : MonoBehaviour
             wasShoot = true;
             Instantiate(projectilePrefab, shootPoint.position, Quaternion.identity);
         }
-
-
-
         if (wasShoot)
         {
             cooldownShoot += Time.fixedDeltaTime;
@@ -108,6 +98,14 @@ public class PlayerController : MonoBehaviour
         }
 
     }
+
+    void FixedUpdate()
+    {
+        PlayerMovement();
+    }
+
+
+
     void Jump()
     {
         playerRigidbody.AddForce(Vector2.up * forceJump, ForceMode2D.Impulse);

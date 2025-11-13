@@ -12,9 +12,10 @@ GameObject:
   - component: {fileID: 1469941895282969761}
   - component: {fileID: 3202141849186106556}
   - component: {fileID: 8621264512695206772}
+  - component: {fileID: -6335646056459680782}
   m_Layer: 0
   m_Name: Proyectile
-  m_TagString: Untagged
+  m_TagString: Proyectile
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -152,3 +153,15 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &-6335646056459680782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6987252653714998982}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7927d1b1edd8dd248ad7051491071f25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

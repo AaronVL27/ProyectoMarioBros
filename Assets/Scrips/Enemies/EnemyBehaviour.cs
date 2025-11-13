@@ -1,6 +1,7 @@
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 
 public class EnemyBehaviour : MonoBehaviour
@@ -8,21 +9,32 @@ public class EnemyBehaviour : MonoBehaviour
     public Transform[] patrolPoints;
     public enum EnemyState { Patrolling, Following }
     public EnemyState actualState;
+    bool toRight = true;
     public float speed = 2f;
 
     [Header("Player check settings")]
 
-    public bool checkPlayer;
+    public bool playerinRange;
     public float radius;
     public float distance;
+    private Transform player;
 
-    bool toRight = true;
-
+    void Start()
+    {
+        player = GameObject.FindGameObjectWithTag("Player").transform;
+    }
     void Update()
     {
+        playerinRange = Physics2D.CircleCast(transform.position, radius, Vector2.zero, distance, LayerMask.GetMask("Player"));
 
-
-        checkPlayer = Physics2D.CircleCast(transform.position, radius, Vector2.down, distance, LayerMask.GetMask("Player"));
+        if (playerinRange)
+        {
+            actualState = EnemyState.Following;
+        }
+        else
+        {
+            actualState = EnemyState.Patrolling;
+        }
 
 
 
@@ -42,11 +54,11 @@ public class EnemyBehaviour : MonoBehaviour
         
         if(Vector2.Distance(transform.position, patrolPoints[0].position) < 1f && toRight)
         {
-            toRight = true;
-        }
-        else if(Vector2.Distance(transform.position, patrolPoints[1].position) < 5f && !toRight)
-        {
             toRight = false;
+        }
+        else if(Vector2.Distance(transform.position, patrolPoints[1].position) < 1f && !toRight)
+        {
+            toRight = true;
         }
 
 
@@ -56,13 +68,13 @@ public class EnemyBehaviour : MonoBehaviour
         }
         else
         {
-            transform.Translate(Vector2.left * Time.deltaTime* speed);
+            transform.Translate(Vector2.left * Time.deltaTime * speed);
         }
     }
 
     void FollowPlayer()
     {
-        
+        transform.position = Vector2.Lerp(transform.position, player.position, Time.deltaTime * speed);
     }
 
     void OnDrawGizmos()

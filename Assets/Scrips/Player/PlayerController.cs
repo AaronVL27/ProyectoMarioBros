@@ -1,5 +1,6 @@
 
-using Unity.VisualScripting;     
+using Unity.VisualScripting;
+using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
@@ -17,7 +18,12 @@ public class PlayerController : MonoBehaviour
     public float radius;
     public float distance;
 
+    [Header("Shoot Settings")]
 
+    public GameObject projectilePrefab;
+    public Transform shootPoint;
+    bool wasShoot;
+    float cooldownShoot;
 
     void Start()
     {
@@ -77,6 +83,30 @@ public class PlayerController : MonoBehaviour
             controlAnimator.SetBool("isJump", false);
         }
 
+
+        if (playerInput.actions["Fire"].WasPressedThisFrame() && transform.localScale.x == -1 && !wasShoot)
+        {
+            wasShoot = true;
+            Instantiate(projectilePrefab, shootPoint.position, Quaternion.Euler(0, 180, 0));
+        }
+        else if (playerInput.actions["Fire"].WasPressedThisFrame() && transform.localScale.x == 1 && !wasShoot)
+        {
+            wasShoot = true;
+            Instantiate(projectilePrefab, shootPoint.position, Quaternion.identity);
+        }
+
+
+
+        if (wasShoot)
+        {
+            cooldownShoot += Time.fixedDeltaTime;
+            if (cooldownShoot >= 0.8f)
+            {
+                wasShoot = false;
+                cooldownShoot = 0;
+            }
+        }
+
     }
     void Jump()
     {
@@ -90,12 +120,8 @@ public class PlayerController : MonoBehaviour
             Gizmos.DrawSphere(transform.position + Vector3.down * distance, radius);
 
         }
-        
-        
-
-
     
 
-    }
+}
     
 

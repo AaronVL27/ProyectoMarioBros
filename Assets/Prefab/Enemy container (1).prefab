@@ -176,7 +176,7 @@ GameObject:
   m_Component:
   - component: {fileID: 867092197633131670}
   m_Layer: 0
-  m_Name: Enemy container
+  m_Name: Enemy container (1)
   m_TagString: Dead
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -191,13 +191,13 @@ Transform:
   m_GameObject: {fileID: 7093342138289559654}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.302871, y: -1.82, z: 0}
+  m_LocalPosition: {x: -1.5232623, y: -1.8295884, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1940042305115260621}
-  - {fileID: 4065233753501216150}
   - {fileID: 613857982126056078}
+  - {fileID: 4065233753501216150}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7209257097120690207

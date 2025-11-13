@@ -1,5 +1,6 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 public class EnemyBehaviour : MonoBehaviour
@@ -15,7 +16,7 @@ public class EnemyBehaviour : MonoBehaviour
     public float radius;
     public float distance;
 
-
+    bool toRight = true;
 
     void Update()
     {
@@ -36,10 +37,17 @@ public class EnemyBehaviour : MonoBehaviour
         }
     }
 
-void Patrol()
-   {
-        bool toRight = true;
-
+    void Patrol()
+    {
+        
+        if(Vector2.Distance(transform.position, patrolPoints[0].position) < 1f && toRight)
+        {
+            toRight = true;
+        }
+        else if(Vector2.Distance(transform.position, patrolPoints[1].position) < 5f && !toRight)
+        {
+            toRight = false;
+        }
 
 
         if (toRight)
@@ -64,7 +72,13 @@ void Patrol()
 
     }
 
-
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Proyectile"))
+        {
+            Destroy(gameObject);
+        }
+    }
 
 
 }

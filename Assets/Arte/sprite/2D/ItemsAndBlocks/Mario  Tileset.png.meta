@@ -1,0 +1,339 @@
+fileFormatVersion: 2
+guid: 4bfea9b8426ac8e4f805ddae1b4a4181
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 227660881531454658
+    second: Mario  Tileset_0
+  - first:
+      213: 491155500244340493
+    second: Mario  Tileset_1
+  - first:
+      213: 4764832334377731783
+    second: Mario  Tileset_2
+  - first:
+      213: -7058690280326906627
+    second: Mario  Tileset_3
+  - first:
+      213: 6562600656444648006
+    second: Mario  Tileset_4
+  - first:
+      213: -2756531891456443802
+    second: Mario  Tileset_5
+  - first:
+      213: 6845425968928942776
+    second: Mario  Tileset_6
+  - first:
+      213: 6166697556981302246
+    second: Mario  Tileset_7
+  - first:
+      213: -8532186519701079753
+    second: Mario  Tileset_8
+  - first:
+      213: -5563481931950682613
+    second: Mario  Tileset_9
+  - first:
+      213: 5835186428435789470
+    second: Mario  Tileset_10
+  - first:
+      213: -441227175999892750
+    second: Mario  Tileset_11
+  - first:
+      213: -3496322989603409593
+    second: Mario  Tileset_12
+  - first:
+      213: -2226154956859287311
+    second: Mario  Tileset_13
+  - first:
+      213: -4599606664883130441
+    second: Mario  Tileset_14
+  - first:
+      213: -7456164371792167414
+    second: Mario  Tileset_15
+  - first:
+      213: -6778132477746627498
+    second: Mario  Tileset_16
+  - first:
+      213: -3572312321384591806
+    second: Mario  Tileset_17
+  - first:
+      213: 2847839003123145507
+    second: Mario  Tileset_18
+  - first:
+      213: -4321547957738169037
+    second: Mario  Tileset_19
+  - first:
+      213: -7227331547418553900
+    second: Mario  Tileset_20
+  - first:
+      213: -6431539408903158243
+    second: Mario  Tileset_21
+  - first:
+      213: 4607261556700010386
+    second: Mario  Tileset_22
+  - first:
+      213: -326647337978997436
+    second: Mario  Tileset_23
+  - first:
+      213: 362500127355997764
+    second: Mario  Tileset_24
+  - first:
+      213: -1483041851239299656
+    second: Mario  Tileset_25
+  - first:
+      213: 8848914168883028463
+    second: Mario  Tileset_26
+  - first:
+      213: 6360436774440477177
+    second: Mario  Tileset_27
+  - first:
+      213: 2281107625876905315
+    second: Mario  Tileset_28
+  - first:
+      213: -3862456024703914883
+    second: Mario  Tileset_29
+  - first:
+      213: 6929773052841489025
+    second: Mario  Tileset_30
+  - first:
+      213: -4126883359722702512
+    second: Mario  Tileset_31
+  - first:
+      213: 7015445808236285043
+    second: Mario  Tileset_32
+  - first:
+      213: 649684498756797558
+    second: Mario  Tileset_33
+  - first:
+      213: -2200514635084184206
+    second: Mario  Tileset_34
+  - first:
+      213: -2576025200440968726
+    second: Mario  Tileset_35
+  - first:
+      213: 849915041041360114
+    second: Mario  Tileset_36
+  - first:
+      213: 2088882427661528030
+    second: Mario  Tileset_37
+  - first:
+      213: -4802478698198426992
+    second: Mario  Tileset_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mario  Tileset_19
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 652
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d933b6707c604c0800000000000000
+      internalID: -4321547957738169037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mario  Tileset_24
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 652
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e861af1fbd70500800000000000000
+      internalID: 362500127355997764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mario  Tileset_29
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 652
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ca4fea5bcc56ac0800000000000000
+      internalID: -3862456024703914883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 217f9f27d82733542af5c992e3f75ffe
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mario  Tileset_0: 227660881531454658
+      Mario  Tileset_1: 491155500244340493
+      Mario  Tileset_10: 5835186428435789470
+      Mario  Tileset_11: -441227175999892750
+      Mario  Tileset_12: -3496322989603409593
+      Mario  Tileset_13: -2226154956859287311
+      Mario  Tileset_14: -4599606664883130441
+      Mario  Tileset_15: -7456164371792167414
+      Mario  Tileset_16: -6778132477746627498
+      Mario  Tileset_17: -3572312321384591806
+      Mario  Tileset_18: 2847839003123145507
+      Mario  Tileset_19: -4321547957738169037
+      Mario  Tileset_2: 4764832334377731783
+      Mario  Tileset_20: -7227331547418553900
+      Mario  Tileset_21: -6431539408903158243
+      Mario  Tileset_22: 4607261556700010386
+      Mario  Tileset_23: -326647337978997436
+      Mario  Tileset_24: 362500127355997764
+      Mario  Tileset_25: -1483041851239299656
+      Mario  Tileset_26: 8848914168883028463
+      Mario  Tileset_27: 6360436774440477177
+      Mario  Tileset_28: 2281107625876905315
+      Mario  Tileset_29: -3862456024703914883
+      Mario  Tileset_3: -7058690280326906627
+      Mario  Tileset_30: 6929773052841489025
+      Mario  Tileset_31: -4126883359722702512
+      Mario  Tileset_32: 7015445808236285043
+      Mario  Tileset_33: 649684498756797558
+      Mario  Tileset_34: -2200514635084184206
+      Mario  Tileset_35: -2576025200440968726
+      Mario  Tileset_36: 849915041041360114
+      Mario  Tileset_37: 2088882427661528030
+      Mario  Tileset_38: -4802478698198426992
+      Mario  Tileset_4: 6562600656444648006
+      Mario  Tileset_5: -2756531891456443802
+      Mario  Tileset_6: 6845425968928942776
+      Mario  Tileset_7: 6166697556981302246
+      Mario  Tileset_8: -8532186519701079753
+      Mario  Tileset_9: -5563481931950682613
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

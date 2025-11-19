@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using UnityEngine.UI;
 
 public class Score : MonoBehaviour
 {
@@ -11,7 +12,8 @@ public class Score : MonoBehaviour
         score = 0;
         scoreText.text = "Score: " + score.ToString();
     }
-
+        
+    
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Player"))
@@ -20,4 +22,7 @@ public class Score : MonoBehaviour
             scoreText.text = "Score: " + score.ToString();
         }
     }
+
+
+    
 }

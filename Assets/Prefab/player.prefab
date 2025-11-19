@@ -16,8 +16,9 @@ GameObject:
   - component: {fileID: 4472270351886448156}
   - component: {fileID: 5295225014591501543}
   - component: {fileID: 4109251988811343691}
+  - component: {fileID: 4208031084435562858}
   m_Layer: 7
-  m_Name: Player
+  m_Name: player
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31,12 +32,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3807582887414487134}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.0035388705, z: -0, w: 0.99999374}
+  m_LocalRotation: {x: 0, y: -0.003543016, z: 0, w: 0.99999374}
   m_LocalPosition: {x: -8, y: -2.85, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 9130544206138790696}
+  - {fileID: 1861572497632599603}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -0.406, z: 0}
 --- !u!212 &5204447173070727376
@@ -227,6 +228,8 @@ MonoBehaviour:
   isGrounded: 0
   radius: 0.5
   distance: 0.4
+  projectilePrefab: {fileID: 6987252653714998982, guid: c00322714e7949d46812795cab8a4853, type: 3}
+  shootPoint: {fileID: 1861572497632599603}
 --- !u!114 &4109251988811343691
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -239,7 +242,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e0064991d4b31234ca5aa4a16d43142e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!1 &6442057671260897377
+--- !u!114 &4208031084435562858
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3807582887414487134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5acfb546e743cc64ea65f1d1175dc69a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  score: 0
+  scoreText: {fileID: 0}
+--- !u!1 &5965622180355673095
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -247,24 +264,24 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 9130544206138790696}
-  m_Layer: 7
-  m_Name: ShootPoint
+  - component: {fileID: 1861572497632599603}
+  m_Layer: 0
+  m_Name: shootPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &9130544206138790696
+--- !u!4 &1861572497632599603
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6442057671260897377}
+  m_GameObject: {fileID: 5965622180355673095}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.65, y: 0, z: -0}
+  m_LocalRotation: {x: -0, y: 0.0035388705, z: -0, w: 0.99999374}
+  m_LocalPosition: {x: 0.56999975, y: 0.20000005, z: -0.039999995}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

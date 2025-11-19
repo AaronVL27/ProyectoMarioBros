@@ -40,6 +40,25 @@ public class PlayerController : MonoBehaviour
             Jump();
 
         }
+        if (playerInput.actions["Fire"].WasPressedThisFrame() && transform.localScale.x == -1 && !wasShoot)
+        {
+            wasShoot = true;
+            Instantiate(projectilePrefab, shootPoint.position, Quaternion.Euler(0, 180, 0));
+        }
+        else if (playerInput.actions["Fire"].WasPressedThisFrame() && transform.localScale.x == 1 && !wasShoot)
+        {
+            wasShoot = true;
+            Instantiate(projectilePrefab, shootPoint.position, Quaternion.identity);
+        }
+        if (wasShoot)
+        {
+            cooldownShoot += Time.deltaTime;
+            if (cooldownShoot >= 0.8f)
+            {
+                wasShoot = false;
+                cooldownShoot = 0;
+            }
+        }
     }
 
 
@@ -77,25 +96,6 @@ public class PlayerController : MonoBehaviour
         }
 
 
-        if (playerInput.actions["Fire"].WasPressedThisFrame() && transform.localScale.x == -1 && !wasShoot)
-        {
-            wasShoot = true;
-            Instantiate(projectilePrefab, shootPoint.position, Quaternion.Euler(0, 180, 0));
-        }
-        else if (playerInput.actions["Fire"].WasPressedThisFrame() && transform.localScale.x == 1 && !wasShoot)
-        {
-            wasShoot = true;
-            Instantiate(projectilePrefab, shootPoint.position, Quaternion.identity);
-        }
-        if (wasShoot)
-        {
-            cooldownShoot += Time.fixedDeltaTime;
-            if (cooldownShoot >= 0.8f)
-            {
-                wasShoot = false;
-                cooldownShoot = 0;
-            }
-        }
 
     }
 

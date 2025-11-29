@@ -5,6 +5,11 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
+    [Header("AudioClips")]
+    public AudioClip Jumpsfx;
+    [Space(2)]
+    [Header("Componetes Movimiento")]
+
     Rigidbody2D playerRigidbody;
     PlayerInput playerInput;
     Animator controlAnimator;
@@ -38,6 +43,7 @@ public class PlayerController : MonoBehaviour
         if (playerInput.actions["Jump"].WasCompletedThisFrame() && isGrounded)
         {
             Jump();
+            AudioManager.instance.PlaySFX(Jumpsfx);
 
         }
         if (playerInput.actions["Fire"].WasPressedThisFrame() && transform.localScale.x == -1 && !wasShoot)
@@ -58,6 +64,10 @@ public class PlayerController : MonoBehaviour
                 wasShoot = false;
                 cooldownShoot = 0;
             }
+        }
+        if (playerInput.actions["Pause"].WasPressedThisFrame())
+        {
+            GameManager.Instance.PauseGame();
         }
     }
 

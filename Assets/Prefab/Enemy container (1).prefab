@@ -10,9 +10,10 @@ GameObject:
   m_Component:
   - component: {fileID: 1940042305115260621}
   - component: {fileID: 654091557339410208}
-  - component: {fileID: 3785382488021634915}
   - component: {fileID: 4530976509434322674}
   - component: {fileID: 7281677408132973648}
+  - component: {fileID: 8887277812740948243}
+  - component: {fileID: 4582009172969741456}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Dead
@@ -29,7 +30,7 @@ Transform:
   m_GameObject: {fileID: 2094515539997278501}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3, y: -1.44, z: 0}
+  m_LocalPosition: {x: 2.59, y: -1.49, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -90,24 +91,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &3785382488021634915
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2094515539997278501}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cceb04bc2e64c57488c645f22a8e152e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  patrolPoints: []
-  actualState: 0
-  speed: 1
-  checkPlayer: 0
-  radius: 3
-  distance: 0
 --- !u!95 &4530976509434322674
 Animator:
   serializedVersion: 7
@@ -166,6 +149,53 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.44444445
+--- !u!50 &8887277812740948243
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2094515539997278501}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
+--- !u!114 &4582009172969741456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2094515539997278501}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cceb04bc2e64c57488c645f22a8e152e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  patrolPoints:
+  - {fileID: 613857982126056078}
+  - {fileID: 4065233753501216150}
+  actualState: 0
+  speed: 1
+  playerinRange: 1
+  radius: 3
+  distance: 0
 --- !u!1 &7093342138289559654
 GameObject:
   m_ObjectHideFlags: 0

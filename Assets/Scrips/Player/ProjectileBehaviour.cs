@@ -2,12 +2,12 @@ using UnityEngine;
 
 public class ProjectileBehaviour : MonoBehaviour
 {
-    Rigidbody2D rigidbody;
+    Rigidbody2D rigidbodyProjectile;
     float lifeTime;
     void Start()
     {
-        rigidbody = GetComponent<Rigidbody2D>();
-        rigidbody.AddForce(transform.right * 8f + transform.up * 1f, ForceMode2D.Impulse);
+        rigidbodyProjectile = GetComponent<Rigidbody2D>();
+        rigidbodyProjectile.AddForce(transform.right * 8f + transform.up * 1f, ForceMode2D.Impulse);
     }
 
     // Update is called once per frame

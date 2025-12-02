@@ -6,6 +6,8 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     [Header("AudioClips")]
+
+    public AudioClip Deadfx;
     public AudioClip Jumpsfx;
     [Space(2)]
     [Header("Componetes Movimiento")]

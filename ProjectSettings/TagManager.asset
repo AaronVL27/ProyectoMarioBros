@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Dead
   - Proyectile
+  - Ground
   layers:
   - Default
   - TransparentFX

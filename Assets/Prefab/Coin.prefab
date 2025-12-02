@@ -161,3 +161,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 29514addacbad504bb11e773f243c0a3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  coinsfx: {fileID: 8300000, guid: 9e4b6d537120bd0468dae2a0b7a52621, type: 3}

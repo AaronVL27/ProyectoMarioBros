@@ -4,6 +4,8 @@ using UnityEngine.SceneManagement;
 public class LIfeControl : MonoBehaviour
 {
 
+    public AudioClip Deadsfx;
+
 
     Rigidbody2D playerRigidbody;
     void Start()
@@ -15,8 +17,18 @@ public class LIfeControl : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Dead"))
         {
+            AudioManager.instance.PlaySFX(Deadsfx);
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+            
+        }
+
+        if (collision.gameObject.CompareTag("Finish"))
+        {
+            GameManager.Instance.ChangeScene("Level2");
+            
         }
     }
+
+    
 
 }

@@ -44,6 +44,12 @@ public class AudioManager : MonoBehaviour
         musicSource.mute = false;
         sfxSource.mute = false;
     }
+    public void PlayMusicWithLoop(AudioClip musicClip)
+    {
+        musicSource.loop = true;
+        musicSource.clip = musicClip;
+        musicSource.Play();
+    }
 
     
 }        

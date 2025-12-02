@@ -42,3 +42,33 @@ public class LIfeControl : MonoBehaviour
 
     }
 }
+using UnityEngine;
+
+public class LifeControl : MonoBehaviour
+{
+    public AudioClip Deadsfx;
+    private PlayerRespawn playerRespawn;
+
+    void Start()
+    {
+        playerRespawn = GetComponent<PlayerRespawn>();
+    }
+
+    void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Dead"))
+        {
+            AudioManager.instance.PlaySFX(Deadsfx);
+            playerRespawn.Respawn();
+        }
+    }
+
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("Dead"))
+        {
+            AudioManager.instance.PlaySFX(Deadsfx);
+            playerRespawn.Respawn();
+        }
+    }
+}

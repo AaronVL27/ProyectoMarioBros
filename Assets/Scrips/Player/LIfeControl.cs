@@ -19,16 +19,26 @@ public class LIfeControl : MonoBehaviour
         {
             AudioManager.instance.PlaySFX(Deadsfx);
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-            
+
         }
 
         if (collision.gameObject.CompareTag("Finish"))
         {
             GameManager.Instance.ChangeScene("Level2");
-            
+
         }
     }
 
-    
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("Dead"))
+        {
+            AudioManager.instance.PlaySFX(Deadsfx);
+            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
 
+        }
+
+
+
+    }
 }

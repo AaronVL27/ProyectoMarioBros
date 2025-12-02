@@ -7,6 +7,7 @@ public class Coins : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
+
             AudioManager.instance.PlaySFX(coinsfx);
             Destroy(gameObject);
         }

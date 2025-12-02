@@ -3,8 +3,11 @@ using Unity.VisualScripting;
 using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.InputSystem;
+
 public class PlayerController : MonoBehaviour
 {
+
+
     [Header("AudioClips")]
 
     public AudioClip Deadfx;
@@ -130,7 +133,9 @@ public class PlayerController : MonoBehaviour
             Gizmos.DrawSphere(transform.position + Vector3.down * distance, radius);
 
         }
-    
+
+
+
 
 }
     

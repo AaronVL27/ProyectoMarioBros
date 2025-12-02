@@ -7,6 +7,7 @@ TagManager:
   - Dead
   - Proyectile
   - Ground
+  - Coin
   layers:
   - Default
   - TransparentFX

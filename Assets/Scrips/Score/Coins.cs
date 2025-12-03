@@ -9,7 +9,7 @@ public class Coins : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-
+            GameManager.Instance.AddCoin();
             AudioManager.instance.PlaySFX(coinsfx);
             Destroy(this.gameObject);
         }

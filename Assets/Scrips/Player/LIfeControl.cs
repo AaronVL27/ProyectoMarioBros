@@ -30,7 +30,7 @@ public class LIfeControl : MonoBehaviour
 
         if (collision.gameObject.CompareTag("Win"))
         {
-            GameManager.Instance.ChangeScene("WinMenu");
+            GameManager.Instance.ShowVictory();
         }
     }
 

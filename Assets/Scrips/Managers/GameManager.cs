@@ -6,9 +6,9 @@ using UnityEngine.Rendering;
 
 public class GameManager : MonoBehaviour
 {
-    public int TotalCoins { get { return TotalCoins; } }
-    
-    private int totalCoins;
+    public GameObject victoryCanvas;
+
+    public int coins;
 
     public static GameManager Instance {get; private set; }
 
@@ -34,6 +34,9 @@ public class GameManager : MonoBehaviour
     public void ChangeScene(string nameNewScene)
     {
         SceneManager.LoadScene(nameNewScene);
+        Time.timeScale = 1; // Reactivar juego
+        AudioManager.instance?.UnMute(); // Reactivar música
+
     }
 
     public void PauseGame()
@@ -60,14 +63,35 @@ public class GameManager : MonoBehaviour
 
     public void MenuReturn()
     {
+        
         SceneManager.LoadScene("InicialMenu");
+        
     }
 
 
+    public void ShowVictory()
+    {
+        {
+
+            victoryCanvas.SetActive(true);
+
+            TMPro.TextMeshProUGUI coinsText =
+            victoryCanvas.transform.Find("Panel/CoinsText").GetComponent<TMPro.TextMeshProUGUI>();
+
+            coinsText.text = "collected coins: " + coins.ToString();
 
 
+            Time.timeScale = 0;
 
+            if (AudioManager.instance != null)
+                AudioManager.instance.Mute();
+        }
+    }
 
+    public void AddCoin()
+    {
+        coins++;
+    }
 
 
 

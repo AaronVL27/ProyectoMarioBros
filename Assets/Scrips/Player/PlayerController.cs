@@ -10,9 +10,10 @@ public class PlayerController : MonoBehaviour
 
     [Header("AudioClips")]
 
+    public AudioClip Attacksfx;
     public AudioClip Deadfx;
     public AudioClip Jumpsfx;
-    [Space(2)]
+    [Space(3)]
     [Header("Componetes Movimiento")]
 
     Rigidbody2D playerRigidbody;
@@ -54,11 +55,13 @@ public class PlayerController : MonoBehaviour
         if (playerInput.actions["Fire"].WasPressedThisFrame() && transform.localScale.x == -1 && !wasShoot)
         {
             wasShoot = true;
+            AudioManager.instance.PlaySFX(Attacksfx);
             Instantiate(projectilePrefab, shootPoint.position, Quaternion.Euler(0, 180, 0));
         }
         else if (playerInput.actions["Fire"].WasPressedThisFrame() && transform.localScale.x == 1 && !wasShoot)
         {
             wasShoot = true;
+            AudioManager.instance.PlaySFX(Attacksfx);
             Instantiate(projectilePrefab, shootPoint.position, Quaternion.identity);
         }
         if (wasShoot)

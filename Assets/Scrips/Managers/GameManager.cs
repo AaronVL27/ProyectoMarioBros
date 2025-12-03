@@ -1,11 +1,15 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using TMPro;
+using UnityEngine.Rendering;
 
 
 public class GameManager : MonoBehaviour
 {
+    public int TotalCoins { get { return TotalCoins; } }
+    
+    private int totalCoins;
 
- 
     public static GameManager Instance {get; private set; }
 
 
@@ -53,6 +57,12 @@ public class GameManager : MonoBehaviour
 
         }
     }
+
+    public void MenuReturn()
+    {
+        SceneManager.LoadScene("InicialMenu");
+    }
+
 
 
 

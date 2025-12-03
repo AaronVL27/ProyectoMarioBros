@@ -421,6 +421,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -5101675511135863228, guid: 1b2260a716586a3489749f16f9b025ac, type: 3}
+      propertyPath: GameManager
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 1936987580507458861, guid: 1b2260a716586a3489749f16f9b025ac, type: 3}
       propertyPath: m_Name
       value: Coin (1)
@@ -22507,6 +22511,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -5101675511135863228, guid: 1b2260a716586a3489749f16f9b025ac, type: 3}
+      propertyPath: GameManager
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 300892211829438200, guid: 1b2260a716586a3489749f16f9b025ac, type: 3}
       propertyPath: m_IsTrigger
       value: 1

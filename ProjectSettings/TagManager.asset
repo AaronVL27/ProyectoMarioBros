@@ -8,6 +8,7 @@ TagManager:
   - Proyectile
   - Ground
   - Coin
+  - Win
   layers:
   - Default
   - TransparentFX

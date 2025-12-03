@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class Coins : MonoBehaviour
 {
+
+
     public AudioClip coinsfx;
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -9,7 +11,7 @@ public class Coins : MonoBehaviour
         {
 
             AudioManager.instance.PlaySFX(coinsfx);
-            Destroy(gameObject);
+            Destroy(this.gameObject);
         }
     }
 }

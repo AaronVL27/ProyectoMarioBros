@@ -16,7 +16,6 @@ GameObject:
   - component: {fileID: 4472270351886448156}
   - component: {fileID: 5295225014591501543}
   - component: {fileID: 4109251988811343691}
-  - component: {fileID: 4208031084435562858}
   m_Layer: 7
   m_Name: player
   m_TagString: Player
@@ -156,8 +155,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0037077402, y: 0.019737005}
-  m_Size: {x: 1.1354287, y: 1.5773778}
+  m_Offset: {x: -0.0037077402, y: 0.010621488}
+  m_Size: {x: 1.1354353, y: 1.1354069}
   m_Direction: 0
 --- !u!95 &6096051981108326917
 Animator:
@@ -223,10 +222,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 09b6fc9768eaf02459378582611931b2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  Deadfx: {fileID: 8300000, guid: 3d216386ed99ec74491102d227f05fe5, type: 3}
+  Jumpsfx: {fileID: 8300000, guid: d9f27d2d29cd1494ea0f7e409fb7ba73, type: 3}
   speed: 5
   forceJump: 14
   isGrounded: 0
-  radius: 0.5
+  radius: 0.4
   distance: 0.4
   projectilePrefab: {fileID: 6987252653714998982, guid: c00322714e7949d46812795cab8a4853, type: 3}
   shootPoint: {fileID: 1861572497632599603}
@@ -242,20 +243,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e0064991d4b31234ca5aa4a16d43142e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &4208031084435562858
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3807582887414487134}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5acfb546e743cc64ea65f1d1175dc69a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  score: 0
-  scoreText: {fileID: 0}
+  Deadsfx: {fileID: 8300000, guid: 3d216386ed99ec74491102d227f05fe5, type: 3}
 --- !u!1 &5965622180355673095
 GameObject:
   m_ObjectHideFlags: 0
@@ -281,7 +269,7 @@ Transform:
   m_GameObject: {fileID: 5965622180355673095}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.0035388705, z: -0, w: 0.99999374}
-  m_LocalPosition: {x: 0.56999975, y: 0.20000005, z: -0.039999995}
+  m_LocalPosition: {x: 0.61, y: 0.48, z: -0.04}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

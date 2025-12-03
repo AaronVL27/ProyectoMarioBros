@@ -1645,7 +1645,7 @@ TextureImporter:
         width: 16
         height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1667,7 +1667,7 @@ TextureImporter:
         width: 16
         height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1689,7 +1689,7 @@ TextureImporter:
         width: 16
         height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1698,6 +1698,28 @@ TextureImporter:
       bones: []
       spriteID: 5cfced99ab408a4418f245044b0e7aa5
       internalID: -1783693998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Super Mario Bros. - Miscellaneous - Tileset_67
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 631
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2d81cc50fc637141b68617d35887d17
+      internalID: 1771974185
       vertices: []
       indices: 
       edges: []
@@ -1780,6 +1802,8 @@ TextureImporter:
       NES - Super Mario Bros. - Miscellaneous - Tileset_64: 1234252889
       NES - Super Mario Bros. - Miscellaneous - Tileset_65: -905773897
       NES - Super Mario Bros. - Miscellaneous - Tileset_66: -1783693998
+      NES - Super Mario Bros. - Miscellaneous - Tileset_67: 1771974185
+      NES - Super Mario Bros. - Miscellaneous - Tileset_68: 309879903
       NES - Super Mario Bros. - Miscellaneous - Tileset_7: 861788986416180228
       NES - Super Mario Bros. - Miscellaneous - Tileset_8: 8723455587290294856
       NES - Super Mario Bros. - Miscellaneous - Tileset_9: 3350174849254535665

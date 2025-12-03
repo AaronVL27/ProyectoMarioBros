@@ -10,7 +10,7 @@ public class ProjectileBehaviour : MonoBehaviour
         rigidbodyProjectile.AddForce(transform.right * 8f + transform.up * 1f, ForceMode2D.Impulse);
     }
 
-    // Update is called once per frame
+
     void Update()
     {
         lifeTime += Time.deltaTime;

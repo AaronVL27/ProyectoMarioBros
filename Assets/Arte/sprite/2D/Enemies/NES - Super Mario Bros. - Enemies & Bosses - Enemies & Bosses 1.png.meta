@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 9831d8b12dc792e47ada794188052bcf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2143735476571687290
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_0
+  - first:
+      213: -1700249303197586965
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_1
+  - first:
+      213: 1419144481669281362
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_2
+  - first:
+      213: -1609314118142058713
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_3
+  - first:
+      213: -7954672589278531362
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_4
+  - first:
+      213: 491673323414429222
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_5
+  - first:
+      213: -1115832466357998823
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_6
+  - first:
+      213: -7414183358311908944
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_7
+  - first:
+      213: 3162580264239862458
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_8
+  - first:
+      213: -3747203919592273881
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_9
+  - first:
+      213: 5415767325200163602
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_10
+  - first:
+      213: -499600947914880473
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_11
+  - first:
+      213: 2445088068954755877
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_12
+  - first:
+      213: -703946594328833002
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_13
+  - first:
+      213: 3981326941812180988
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_14
+  - first:
+      213: -8956454282251482290
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_15
+  - first:
+      213: -6821466843370362691
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_16
+  - first:
+      213: -7163619089390551779
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_17
+  - first:
+      213: -7601544463681649096
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_18
+  - first:
+      213: 3502347733479667658
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_19
+  - first:
+      213: 2738336343763892686
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_20
+  - first:
+      213: 8276576249237346860
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_21
+  - first:
+      213: 1633602767370794688
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_22
+  - first:
+      213: -8111883277001402501
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_23
+  - first:
+      213: 2803883386804117471
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_24
+  - first:
+      213: 2084987621669151304
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_25
+  - first:
+      213: 5079826616872442946
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_26
+  - first:
+      213: 767546837436726411
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_27
+  - first:
+      213: -1594170309421662859
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_28
+  - first:
+      213: 5648357541970574596
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_29
+  - first:
+      213: -4350438553710872523
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_30
+  - first:
+      213: -2760811412053823576
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_31
+  - first:
+      213: -493848075456041971
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_32
+  - first:
+      213: 7525623772829125831
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_33
+  - first:
+      213: 1691190427379751834
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_34
+  - first:
+      213: 4790107106037544372
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_35
+  - first:
+      213: -3818196832599759982
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_36
+  - first:
+      213: -5500629294259766023
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_37
+  - first:
+      213: 8168006337971782704
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_38
+  - first:
+      213: 343978776432022796
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_39
+  - first:
+      213: -9013164619436096772
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_40
+  - first:
+      213: -8901716701840837428
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_41
+  - first:
+      213: 9052208301262107031
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_42
+  - first:
+      213: -5925048865958654415
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_43
+  - first:
+      213: -6681073048518024715
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_44
+  - first:
+      213: 8686112286627727909
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_45
+  - first:
+      213: -9163835175394901341
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_46
+  - first:
+      213: 3330605484314610505
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_47
+  - first:
+      213: 972059521037386020
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_48
+  - first:
+      213: -8845569760908209275
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_49
+  - first:
+      213: -6751783216242214724
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_50
+  - first:
+      213: 5170209652601838067
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_51
+  - first:
+      213: 2270461198777942498
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_52
+  - first:
+      213: 4261943397955907326
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_53
+  - first:
+      213: 3731831358989997789
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_54
+  - first:
+      213: -1253437219174590819
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_55
+  - first:
+      213: 8122494291928986407
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_56
+  - first:
+      213: -5955201235041796219
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_57
+  - first:
+      213: -5187393678511578521
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_58
+  - first:
+      213: 2522534637894622920
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_59
+  - first:
+      213: -602007481969719232
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_60
+  - first:
+      213: -2937530437164358347
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_61
+  - first:
+      213: 2553823811547278301
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_62
+  - first:
+      213: -6062051256514739647
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_63
+  - first:
+      213: 7878558372492186008
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_64
+  - first:
+      213: -5488579729390765649
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_65
+  - first:
+      213: 4339077752403231702
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_66
+  - first:
+      213: 296793724711380281
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_67
+  - first:
+      213: -8431360759404992771
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_68
+  - first:
+      213: 1187574328752982897
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_69
+  - first:
+      213: 6777759810115484648
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_70
+  - first:
+      213: 6809860021286027255
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_71
+  - first:
+      213: 6645120902625743686
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_72
+  - first:
+      213: 1705446420011742336
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_73
+  - first:
+      213: 8454086896344854712
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_74
+  - first:
+      213: 3049981860045960258
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_75
+  - first:
+      213: 630892138473780203
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_76
+  - first:
+      213: -4435922507382629651
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_77
+  - first:
+      213: 3340706312924263947
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_78
+  - first:
+      213: 4061656820346941889
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_79
+  - first:
+      213: 8740963416527492003
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_80
+  - first:
+      213: -6324645199150058980
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_81
+  - first:
+      213: -6539929822075501027
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_82
+  - first:
+      213: -3959455863892189533
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_83
+  - first:
+      213: 6877397758276505963
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_84
+  - first:
+      213: 8025072044356339765
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_85
+  - first:
+      213: -7493458634109137006
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_86
+  - first:
+      213: 1912359055717195299
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_87
+  - first:
+      213: -1465872721964221774
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_88
+  - first:
+      213: 4880425287842210068
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_89
+  - first:
+      213: -3544091302135711692
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_90
+  - first:
+      213: 5414068700989966008
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_91
+  - first:
+      213: -2887576051078074543
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_92
+  - first:
+      213: 1733264557653002954
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_93
+  - first:
+      213: -8373000556750884981
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_94
+  - first:
+      213: 1871039651204425301
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_95
+  - first:
+      213: 951897580800636168
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_96
+  - first:
+      213: -4593903327534381758
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_97
+  - first:
+      213: -7431169168008124597
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_98
+  - first:
+      213: 3260793192057997455
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_99
+  - first:
+      213: 4087880018856164830
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_100
+  - first:
+      213: -8149072695178971245
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_101
+  - first:
+      213: 4791856504092894498
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_102
+  - first:
+      213: 743079346715453881
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_103
+  - first:
+      213: 906111730832715219
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_104
+  - first:
+      213: -4541684266847206375
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_105
+  - first:
+      213: 7071010269175534791
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_106
+  - first:
+      213: -6509717431397292707
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_107
+  - first:
+      213: -4666187343465674726
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_108
+  - first:
+      213: 8839842782802306974
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_109
+  - first:
+      213: 1894396184288388329
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_110
+  - first:
+      213: 707051722374678967
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_111
+  - first:
+      213: -8544519568583684395
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_112
+  - first:
+      213: -6030800177106664964
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_113
+  - first:
+      213: 2436381369122349687
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_114
+  - first:
+      213: 8909698604620924218
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_115
+  - first:
+      213: 7003643593619258150
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_116
+  - first:
+      213: -3298048284592425395
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_117
+  - first:
+      213: -3632260165437981329
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_118
+  - first:
+      213: 1558569962982025006
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_119
+  - first:
+      213: -5228080594439251482
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_120
+  - first:
+      213: 3253721994774744525
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_121
+  - first:
+      213: 9013476403532560537
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_122
+  - first:
+      213: 2179550622954351395
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_123
+  - first:
+      213: -2096052528877309362
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_124
+  - first:
+      213: -1666980364561780211
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_125
+  - first:
+      213: 4527662780977709658
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_126
+  - first:
+      213: 2618437674939599533
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_127
+  - first:
+      213: 2473945126244943432
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_128
+  - first:
+      213: 8653294171571945281
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_129
+  - first:
+      213: -5417034067617081049
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_130
+  - first:
+      213: 5469721603030673688
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_131
+  - first:
+      213: 158042125027538134
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_132
+  - first:
+      213: 3903118940644276561
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_133
+  - first:
+      213: 3323494192315804694
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_134
+  - first:
+      213: -8393254424090604082
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_135
+  - first:
+      213: 5674423425040588739
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_136
+  - first:
+      213: 8494429372661056296
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_137
+  - first:
+      213: 5932707797566257555
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_138
+  - first:
+      213: -7101434173894673670
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_139
+  - first:
+      213: 4152267586831171827
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_140
+  - first:
+      213: 1616636196966034280
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_141
+  - first:
+      213: -2179294453563978332
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_142
+  - first:
+      213: 834713297888115694
+    second: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_143
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 18
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_0
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 133
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686ba8a21fbef32e0800000000000000
+      internalID: -2143735476571687290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 005d0eaa6993caa4fa3cdb6d88af4ddc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_0: -2143735476571687290
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_1: -1700249303197586965
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_10: 5415767325200163602
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_100: 4087880018856164830
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_101: -8149072695178971245
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_102: 4791856504092894498
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_103: 743079346715453881
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_104: 906111730832715219
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_105: -4541684266847206375
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_106: 7071010269175534791
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_107: -6509717431397292707
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_108: -4666187343465674726
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_109: 8839842782802306974
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_11: -499600947914880473
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_110: 1894396184288388329
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_111: 707051722374678967
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_112: -8544519568583684395
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_113: -6030800177106664964
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_114: 2436381369122349687
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_115: 8909698604620924218
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_116: 7003643593619258150
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_117: -3298048284592425395
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_118: -3632260165437981329
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_119: 1558569962982025006
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_12: 2445088068954755877
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_120: -5228080594439251482
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_121: 3253721994774744525
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_122: 9013476403532560537
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_123: 2179550622954351395
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_124: -2096052528877309362
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_125: -1666980364561780211
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_126: 4527662780977709658
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_127: 2618437674939599533
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_128: 2473945126244943432
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_129: 8653294171571945281
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_13: -703946594328833002
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_130: -5417034067617081049
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_131: 5469721603030673688
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_132: 158042125027538134
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_133: 3903118940644276561
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_134: 3323494192315804694
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_135: -8393254424090604082
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_136: 5674423425040588739
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_137: 8494429372661056296
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_138: 5932707797566257555
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_139: -7101434173894673670
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_14: 3981326941812180988
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_140: 4152267586831171827
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_141: 1616636196966034280
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_142: -2179294453563978332
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_143: 834713297888115694
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_15: -8956454282251482290
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_16: -6821466843370362691
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_17: -7163619089390551779
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_18: -7601544463681649096
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_19: 3502347733479667658
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_2: 1419144481669281362
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_20: 2738336343763892686
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_21: 8276576249237346860
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_22: 1633602767370794688
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_23: -8111883277001402501
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_24: 2803883386804117471
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_25: 2084987621669151304
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_26: 5079826616872442946
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_27: 767546837436726411
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_28: -1594170309421662859
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_29: 5648357541970574596
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_3: -1609314118142058713
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_30: -4350438553710872523
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_31: -2760811412053823576
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_32: -493848075456041971
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_33: 7525623772829125831
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_34: 1691190427379751834
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_35: 4790107106037544372
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_36: -3818196832599759982
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_37: -5500629294259766023
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_38: 8168006337971782704
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_39: 343978776432022796
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_4: -7954672589278531362
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_40: -9013164619436096772
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_41: -8901716701840837428
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_42: 9052208301262107031
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_43: -5925048865958654415
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_44: -6681073048518024715
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_45: 8686112286627727909
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_46: -9163835175394901341
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_47: 3330605484314610505
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_48: 972059521037386020
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_49: -8845569760908209275
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_5: 491673323414429222
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_50: -6751783216242214724
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_51: 5170209652601838067
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_52: 2270461198777942498
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_53: 4261943397955907326
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_54: 3731831358989997789
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_55: -1253437219174590819
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_56: 8122494291928986407
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_57: -5955201235041796219
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_58: -5187393678511578521
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_59: 2522534637894622920
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_6: -1115832466357998823
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_60: -602007481969719232
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_61: -2937530437164358347
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_62: 2553823811547278301
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_63: -6062051256514739647
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_64: 7878558372492186008
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_65: -5488579729390765649
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_66: 4339077752403231702
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_67: 296793724711380281
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_68: -8431360759404992771
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_69: 1187574328752982897
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_7: -7414183358311908944
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_70: 6777759810115484648
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_71: 6809860021286027255
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_72: 6645120902625743686
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_73: 1705446420011742336
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_74: 8454086896344854712
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_75: 3049981860045960258
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_76: 630892138473780203
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_77: -4435922507382629651
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_78: 3340706312924263947
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_79: 4061656820346941889
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_8: 3162580264239862458
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_80: 8740963416527492003
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_81: -6324645199150058980
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_82: -6539929822075501027
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_83: -3959455863892189533
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_84: 6877397758276505963
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_85: 8025072044356339765
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_86: -7493458634109137006
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_87: 1912359055717195299
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_88: -1465872721964221774
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_89: 4880425287842210068
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_9: -3747203919592273881
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_90: -3544091302135711692
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_91: 5414068700989966008
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_92: -2887576051078074543
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_93: 1733264557653002954
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_94: -8373000556750884981
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_95: 1871039651204425301
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_96: 951897580800636168
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_97: -4593903327534381758
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_98: -7431169168008124597
+      NES - Super Mario Bros. - Enemies & Bosses - Enemies & Bosses 1_99: 3260793192057997455
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

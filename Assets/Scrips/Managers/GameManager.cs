@@ -7,8 +7,9 @@ using UnityEngine.Rendering;
 public class GameManager : MonoBehaviour
 {
     public GameObject victoryCanvas;
-
+    public GameObject pauseCanvas;
     public int coins;
+    public bool canPause = true;
 
     public static GameManager Instance {get; private set; }
 
@@ -34,31 +35,43 @@ public class GameManager : MonoBehaviour
     public void ChangeScene(string nameNewScene)
     {
         SceneManager.LoadScene(nameNewScene);
-        Time.timeScale = 1; // Reactivar juego
-        AudioManager.instance?.UnMute(); // Reactivar música
+        Time.timeScale = 1;
+        AudioManager.instance?.UnMute();
 
     }
 
     public void PauseGame()
     {
-        isPaused = !isPaused;
-        if(isPaused)
+
+
+        if (!canPause) return;
         {
-            Time.timeScale = 0;
-            if(AudioManager.instance != null)
+            isPaused = !isPaused;
+            if (isPaused)
             {
-                AudioManager.instance.Mute();
+
+                pauseCanvas.SetActive(true);
+                Time.timeScale = 0;
+                if (AudioManager.instance != null)
+                {
+                    AudioManager.instance.Mute();
+                }
             }
-        }
-        else
-        {
-            Time.timeScale = 1;
-            if(AudioManager.instance != null)
+            else
             {
-                AudioManager.instance.UnMute();
+
+                pauseCanvas.SetActive(false);
+                Time.timeScale = 1;
+                if (AudioManager.instance != null)
+                {
+                    AudioManager.instance.UnMute();
+                }
+
             }
 
         }
+
+
     }
 
     public void MenuReturn()
@@ -72,7 +85,7 @@ public class GameManager : MonoBehaviour
     public void ShowVictory()
     {
         {
-
+            
             victoryCanvas.SetActive(true);
 
             TMPro.TextMeshProUGUI coinsText =
@@ -80,6 +93,7 @@ public class GameManager : MonoBehaviour
 
             coinsText.text = "collected coins: " + coins.ToString();
 
+            canPause = false;
 
             Time.timeScale = 0;
 

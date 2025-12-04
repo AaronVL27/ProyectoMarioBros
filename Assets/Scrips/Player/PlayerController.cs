@@ -11,7 +11,7 @@ public class PlayerController : MonoBehaviour
     [Header("AudioClips")]
 
     public AudioClip Attacksfx;
-    public AudioClip Deadfx;
+    
     public AudioClip Jumpsfx;
     [Space(3)]
     [Header("Componetes Movimiento")]

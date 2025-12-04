@@ -1,10 +1,14 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Collections;
+
+    
+
 
 public class LIfeControl : MonoBehaviour
 {
 
-    public AudioClip Deadsfx;
+    public AudioClip Deadfx;
 
 
     Rigidbody2D playerRigidbody;
@@ -17,8 +21,8 @@ public class LIfeControl : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Dead"))
         {
-            AudioManager.instance.PlaySFX(Deadsfx);
-            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+
+            StartCoroutine(DeathRoutine());
 
         }
 
@@ -33,7 +37,25 @@ public class LIfeControl : MonoBehaviour
             GameManager.Instance.ShowVictory();
         }
     }
+    IEnumerator DeathRoutine()
+    {
+        //  Reproducir sonido de muerte
+        AudioManager.instance.PlaySFX(Deadfx);
 
-   
+        // Congelar movimiento del jugador
+        playerRigidbody.linearVelocity = Vector2.zero;
+        playerRigidbody.bodyType = RigidbodyType2D.Kinematic;
+
+        //  Congelar enemigos
+        Time.timeScale = 0;  // Esto congela TODO excepto el Audio
+
+        //  Esperar 3 segundos (pero como el tiempo está congelado usamos tiempo real)
+        yield return new WaitForSecondsRealtime(3f);
+
+        //  Reiniciar nivel
+        Time.timeScale = 1;
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+
 }
 

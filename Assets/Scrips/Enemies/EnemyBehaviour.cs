@@ -88,6 +88,7 @@ public class EnemyBehaviour : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Proyectile"))
         {
+            GameManager.Instance.AddEnemyKill();
             Destroy(gameObject);
         }
     }

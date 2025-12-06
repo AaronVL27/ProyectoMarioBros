@@ -41,8 +41,9 @@ public class LIfeControl : MonoBehaviour
     }
     IEnumerator DeathRoutine()
     {
+        
 
-        GameManager.Instance.AddDeath();
+        AudioManager.instance.PlayMusicNoLoop(Deadfx);
         AudioManager.instance.Mute();
         GetComponent<Animator>().SetBool("isDead", true);
 

@@ -51,5 +51,12 @@ public class AudioManager : MonoBehaviour
         musicSource.Play();
     }
 
+    public void PlayMusicNoLoop(AudioClip musicClip)
+    {
+        musicSource.loop = false;
+        musicSource.clip = musicClip;
+        musicSource.Play();
+    }   
+
     
 }        
